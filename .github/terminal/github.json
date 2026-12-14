@@ -1,16 +1,16 @@
 {
  "login": "Brunoo47",
  "createdAt": "2023-02-12T16:13:10Z",
- "followers": 92,
+ "followers": 90,
  "repos": 5,
  "stars": 6,
- "total": 1030,
+ "total": 992,
  "prs": 0,
- "commitsYear": 1024,
+ "commitsYear": 986,
  "commitsAllTime": 1362,
  "load": [
   0,
-  10,
+  8,
   61
  ],
  "current": 0,
@@ -113,5 +113,5 @@
    "date": "2026-02-04T13:49:59Z"
   }
  ],
- "fetchedAt": "2026-12-13T00:48:08.205Z"
+ "fetchedAt": "2026-12-14T00:24:48.711Z"
 }
