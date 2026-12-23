@@ -24,7 +24,6 @@
 <rect x="39" y="134" width="763" height="6" rx="3" fill="#a78bfa"/>
 <text x="22" y="154" class="s"><tspan fill="#56d4dd">■</tspan> públicos 23   <tspan fill="#a78bfa">■</tspan> privados 1.022</text>
 <text x="22" y="178" class="h">Contribuições por dia</text>
-<rect x="52" y="212" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-22: 0</title></rect>
 <rect x="52" y="226" width="11" height="11" rx="2" fill="#2e1f5e"><title>2025-12-23: 2</title></rect>
 <rect x="52" y="240" width="11" height="11" rx="2" fill="#2e1f5e"><title>2025-12-24: 2</title></rect>
 <rect x="52" y="254" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-25: 0</title></rect>
@@ -402,6 +401,7 @@
 <rect x="780" y="198" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-20: 0</title></rect>
 <rect x="780" y="212" width="11" height="11" rx="2" fill="#2e1f5e"><title>2026-12-21: 1</title></rect>
 <rect x="780" y="226" width="11" height="11" rx="2" fill="#4c3a8f"><title>2026-12-22: 3</title></rect>
+<rect x="780" y="240" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-23: 0</title></rect>
 <text x="22" y="221" class="s">Seg</text>
 <text x="22" y="249" class="s">Qua</text>
 <text x="22" y="277" class="s">Sex</text>
@@ -462,5 +462,5 @@
 <text x="449" y="443" class="s">3</text></g>
 <line x1="22" y1="552" x2="802" y2="552" stroke="#30363d"/>
 <text x="22" y="574" class="s">🔒 privados entram só como números — nenhum nome, mensagem ou código sai dos repositórios.</text>
-<text x="802" y="22" class="s" text-anchor="end">atualizado 22/12/2026, 13:25</text>
+<text x="802" y="22" class="s" text-anchor="end">atualizado 23/12/2026, 13:12</text>
 </svg>
