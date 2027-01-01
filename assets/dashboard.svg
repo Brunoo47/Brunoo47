@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="824" height="590" viewBox="0 0 824 590" role="img" aria-labelledby="dt dd">
-<title id="dt">Dashboard de atividade</title><desc id="dd">1.074 contribuições em 12 meses, 1.069 commits (1.046 em repositórios privados), 0 pull requests, 191 dias ativos.</desc>
+<title id="dt">Dashboard de atividade</title><desc id="dd">1.167 contribuições em 12 meses, 1.162 commits (1.139 em repositórios privados), 0 pull requests, 191 dias ativos.</desc>
 <defs><linearGradient id="dbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f1320"/><stop offset="1" stop-color="#0a0d14"/></linearGradient></defs>
 <style>
     text{font-family:'JetBrains Mono','Fira Code','DejaVu Sans Mono',Menlo,Consolas,monospace;fill:#e6edf3}
@@ -13,18 +13,17 @@
 <circle cx="22" cy="18" r="6" fill="#ff5f57"/><circle cx="42" cy="18" r="6" fill="#febc2e"/><circle cx="62" cy="18" r="6" fill="#28c840"/>
 <text x="84" y="22" class="s" style="font-size:12px">dashboard — últimos 12 meses · públicos + privados</text>
 <g class="in" style="animation-delay:0ms"><rect x="22" y="50" width="186" height="72" rx="8" fill="#121725" stroke="#30363d"/>
-<text x="36" y="70" class="l">contribuições</text><text x="36" y="98" class="big">1.074</text><text x="36" y="114" class="s">1.074 em 2026</text></g>
+<text x="36" y="70" class="l">contribuições</text><text x="36" y="98" class="big">1.167</text><text x="36" y="114" class="s">0 em 2027</text></g>
 <g class="in" style="animation-delay:90ms"><rect x="220" y="50" width="186" height="72" rx="8" fill="#121725" stroke="#30363d"/>
-<text x="234" y="70" class="l">commits</text><text x="234" y="98" class="big">1.069</text><text x="234" y="114" class="s">98% em privados</text></g>
+<text x="234" y="70" class="l">commits</text><text x="234" y="98" class="big">1.162</text><text x="234" y="114" class="s">98% em privados</text></g>
 <g class="in" style="animation-delay:180ms"><rect x="418" y="50" width="186" height="72" rx="8" fill="#121725" stroke="#30363d"/>
 <text x="432" y="70" class="l">maior streak</text><text x="432" y="98" class="big">5d</text><text x="432" y="114" class="s">atual: 4d seguidos</text></g>
 <g class="in" style="animation-delay:270ms"><rect x="616" y="50" width="186" height="72" rx="8" fill="#121725" stroke="#30363d"/>
 <text x="630" y="70" class="l">dias ativos</text><text x="630" y="98" class="big">191</text><text x="630" y="114" class="s">nos últimos 12 meses</text></g>
-<rect x="22" y="134" width="15" height="6" rx="3" fill="#56d4dd"/>
-<rect x="39" y="134" width="763" height="6" rx="3" fill="#a78bfa"/>
-<text x="22" y="154" class="s"><tspan fill="#56d4dd">■</tspan> públicos 23   <tspan fill="#a78bfa">■</tspan> privados 1.046</text>
+<rect x="22" y="134" width="13" height="6" rx="3" fill="#56d4dd"/>
+<rect x="37" y="134" width="765" height="6" rx="3" fill="#a78bfa"/>
+<text x="22" y="154" class="s"><tspan fill="#56d4dd">■</tspan> públicos 23   <tspan fill="#a78bfa">■</tspan> privados 1.139</text>
 <text x="22" y="178" class="h">Contribuições por dia</text>
-<rect x="52" y="240" width="11" height="11" rx="2" fill="#161b22"><title>2025-12-31: 0</title></rect>
 <rect x="52" y="254" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-01-01: 5</title></rect>
 <rect x="52" y="268" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-01-02: 6</title></rect>
 <rect x="52" y="282" width="11" height="11" rx="2" fill="#161b22"><title>2026-01-03: 0</title></rect>
@@ -35,7 +34,6 @@
 <rect x="66" y="254" width="11" height="11" rx="2" fill="#161b22"><title>2026-01-08: 0</title></rect>
 <rect x="66" y="268" width="11" height="11" rx="2" fill="#161b22"><title>2026-01-09: 0</title></rect>
 <rect x="66" y="282" width="11" height="11" rx="2" fill="#161b22"><title>2026-01-10: 0</title></rect>
-<text x="66" y="192" class="s">jan</text>
 <rect x="80" y="198" width="11" height="11" rx="2" fill="#161b22"><title>2026-01-11: 0</title></rect>
 <rect x="80" y="212" width="11" height="11" rx="2" fill="#2e1f5e"><title>2026-01-12: 1</title></rect>
 <rect x="80" y="226" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-01-13: 7</title></rect>
@@ -62,7 +60,7 @@
 <rect x="122" y="226" width="11" height="11" rx="2" fill="#2e1f5e"><title>2026-02-03: 1</title></rect>
 <rect x="122" y="240" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-02-04: 5</title></rect>
 <rect x="122" y="254" width="11" height="11" rx="2" fill="#2e1f5e"><title>2026-02-05: 1</title></rect>
-<rect x="122" y="268" width="11" height="11" rx="2" fill="#ddd6fe"><title>2026-02-06: 15</title></rect>
+<rect x="122" y="268" width="11" height="11" rx="2" fill="#a78bfa"><title>2026-02-06: 15</title></rect>
 <rect x="122" y="282" width="11" height="11" rx="2" fill="#161b22"><title>2026-02-07: 0</title></rect>
 <text x="122" y="192" class="s">fev</text>
 <rect x="136" y="198" width="11" height="11" rx="2" fill="#161b22"><title>2026-02-08: 0</title></rect>
@@ -373,7 +371,7 @@
 <rect x="724" y="226" width="11" height="11" rx="2" fill="#4c3a8f"><title>2026-12-01: 4</title></rect>
 <rect x="724" y="240" width="11" height="11" rx="2" fill="#4c3a8f"><title>2026-12-02: 3</title></rect>
 <rect x="724" y="254" width="11" height="11" rx="2" fill="#4c3a8f"><title>2026-12-03: 3</title></rect>
-<rect x="724" y="268" width="11" height="11" rx="2" fill="#a78bfa"><title>2026-12-04: 8</title></rect>
+<rect x="724" y="268" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-12-04: 5</title></rect>
 <rect x="724" y="282" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-05: 0</title></rect>
 <rect x="738" y="198" width="11" height="11" rx="2" fill="#161b22"><title>2026-12-06: 0</title></rect>
 <rect x="738" y="212" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-12-07: 6</title></rect>
@@ -401,7 +399,8 @@
 <rect x="780" y="212" width="11" height="11" rx="2" fill="#ddd6fe"><title>2026-12-28: 17</title></rect>
 <rect x="780" y="226" width="11" height="11" rx="2" fill="#2e1f5e"><title>2026-12-29: 2</title></rect>
 <rect x="780" y="240" width="11" height="11" rx="2" fill="#7c5cd6"><title>2026-12-30: 7</title></rect>
-<rect x="780" y="254" width="11" height="11" rx="2" fill="#4c3a8f"><title>2026-12-31: 3</title></rect>
+<rect x="780" y="254" width="11" height="11" rx="2" fill="#ddd6fe"><title>2026-12-31: 99</title></rect>
+<rect x="780" y="268" width="11" height="11" rx="2" fill="#161b22"><title>2027-01-01: 0</title></rect>
 <text x="22" y="221" class="s">Seg</text>
 <text x="22" y="249" class="s">Qua</text>
 <text x="22" y="277" class="s">Sex</text>
@@ -417,41 +416,40 @@
 <line x1="22" y1="494" x2="418" y2="494" stroke="#1c2230"/>
 <line x1="22" y1="424" x2="418" y2="424" stroke="#1c2230"/>
 <line x1="22" y1="354" x2="418" y2="354" stroke="#1c2230"/>
-<path class="in" style="animation-delay:200ms" fill="#a78bfa" opacity="0.75" d="M26,494 V454.8313253012048 Q26,451.8313253012048 29,451.8313253012048 H48 Q51,451.8313253012048 51,454.8313253012048 V494 Z"/>
-<text x="38.5" y="508" class="s" text-anchor="middle">jan</text>
-<path class="in" style="animation-delay:240ms" fill="#a78bfa" opacity="0.75" d="M59,494 V429.5301204819277 Q59,426.5301204819277 62,426.5301204819277 H81 Q84,426.5301204819277 84,429.5301204819277 V494 Z"/>
-<text x="71.5" y="508" class="s" text-anchor="middle">fev</text>
-<path class="in" style="animation-delay:280ms" fill="#a78bfa" opacity="0.75" d="M92,494 V429.5301204819277 Q92,426.5301204819277 95,426.5301204819277 H114 Q117,426.5301204819277 117,429.5301204819277 V494 Z"/>
-<text x="104.5" y="508" class="s" text-anchor="middle">mar</text>
-<path class="in" style="animation-delay:320ms" fill="#a78bfa" opacity="0.75" d="M125,494 V459.89156626506025 Q125,456.89156626506025 128,456.89156626506025 H147 Q150,456.89156626506025 150,459.89156626506025 V494 Z"/>
-<text x="137.5" y="508" class="s" text-anchor="middle">abr</text>
-<path class="in" style="animation-delay:360ms" fill="#a78bfa" opacity="0.75" d="M158,494 V416.87951807228916 Q158,413.87951807228916 161,413.87951807228916 H180 Q183,413.87951807228916 183,416.87951807228916 V494 Z"/>
-<text x="170.5" y="508" class="s" text-anchor="middle">mai</text>
-<path class="in" style="animation-delay:400ms" fill="#a78bfa" opacity="0.75" d="M191,494 V419.4096385542169 Q191,416.4096385542169 194,416.4096385542169 H213 Q216,416.4096385542169 216,419.4096385542169 V494 Z"/>
-<text x="203.5" y="508" class="s" text-anchor="middle">jun</text>
-<path class="in" style="animation-delay:440ms" fill="#a78bfa" opacity="0.75" d="M224,494 V394.10843373493975 Q224,391.10843373493975 227,391.10843373493975 H246 Q249,391.10843373493975 249,394.10843373493975 V494 Z"/>
-<text x="236.5" y="508" class="s" text-anchor="middle">jul</text>
-<path class="in" style="animation-delay:480ms" fill="#a78bfa" opacity="0.75" d="M257,494 V453.9879518072289 Q257,450.9879518072289 260,450.9879518072289 H279 Q282,450.9879518072289 282,453.9879518072289 V494 Z"/>
-<text x="269.5" y="508" class="s" text-anchor="middle">ago</text>
-<path class="in" style="animation-delay:520ms" fill="#a78bfa" opacity="0.75" d="M290,494 V432.90361445783134 Q290,429.90361445783134 293,429.90361445783134 H312 Q315,429.90361445783134 315,432.90361445783134 V494 Z"/>
-<text x="302.5" y="508" class="s" text-anchor="middle">set</text>
-<path class="in" style="animation-delay:560ms" fill="#ddd6fe" opacity="1" d="M323,494 V357 Q323,354 326,354 H345 Q348,354 348,357 V494 Z"/>
-<text x="335.5" y="508" class="s" text-anchor="middle">out</text>
-<text x="335.5" y="349" class="s" text-anchor="middle" style="fill:#e6edf3">166</text>
-<path class="in" style="animation-delay:600ms" fill="#a78bfa" opacity="0.75" d="M356,494 V400.0120481927711 Q356,397.0120481927711 359,397.0120481927711 H378 Q381,397.0120481927711 381,400.0120481927711 V494 Z"/>
-<text x="368.5" y="508" class="s" text-anchor="middle">nov</text>
-<path class="in" style="animation-delay:640ms" fill="#a78bfa" opacity="0.75" d="M389,494 V410.13253012048193 Q389,407.13253012048193 392,407.13253012048193 H411 Q414,407.13253012048193 414,410.13253012048193 V494 Z"/>
-<text x="401.5" y="508" class="s" text-anchor="middle">dez</text>
-<text x="22" y="532" class="l">recorde: <tspan fill="#e6edf3" font-weight="700">28 em 10/11/2026</tspan></text>
+<path class="in" style="animation-delay:200ms" fill="#a78bfa" opacity="0.75" d="M26,494 V439.85714285714283 Q26,436.85714285714283 29,436.85714285714283 H48 Q51,436.85714285714283 51,439.85714285714283 V494 Z"/>
+<text x="38.5" y="508" class="s" text-anchor="middle">fev</text>
+<path class="in" style="animation-delay:240ms" fill="#a78bfa" opacity="0.75" d="M59,494 V439.85714285714283 Q59,436.85714285714283 62,436.85714285714283 H81 Q84,436.85714285714283 84,439.85714285714283 V494 Z"/>
+<text x="71.5" y="508" class="s" text-anchor="middle">mar</text>
+<path class="in" style="animation-delay:280ms" fill="#a78bfa" opacity="0.75" d="M92,494 V465.57142857142856 Q92,462.57142857142856 95,462.57142857142856 H114 Q117,462.57142857142856 117,465.57142857142856 V494 Z"/>
+<text x="104.5" y="508" class="s" text-anchor="middle">abr</text>
+<path class="in" style="animation-delay:320ms" fill="#a78bfa" opacity="0.75" d="M125,494 V429.1428571428571 Q125,426.1428571428571 128,426.1428571428571 H147 Q150,426.1428571428571 150,429.1428571428571 V494 Z"/>
+<text x="137.5" y="508" class="s" text-anchor="middle">mai</text>
+<path class="in" style="animation-delay:360ms" fill="#a78bfa" opacity="0.75" d="M158,494 V431.2857142857143 Q158,428.2857142857143 161,428.2857142857143 H180 Q183,428.2857142857143 183,431.2857142857143 V494 Z"/>
+<text x="170.5" y="508" class="s" text-anchor="middle">jun</text>
+<path class="in" style="animation-delay:400ms" fill="#a78bfa" opacity="0.75" d="M191,494 V409.85714285714283 Q191,406.85714285714283 194,406.85714285714283 H213 Q216,406.85714285714283 216,409.85714285714283 V494 Z"/>
+<text x="203.5" y="508" class="s" text-anchor="middle">jul</text>
+<path class="in" style="animation-delay:440ms" fill="#a78bfa" opacity="0.75" d="M224,494 V460.57142857142856 Q224,457.57142857142856 227,457.57142857142856 H246 Q249,457.57142857142856 249,460.57142857142856 V494 Z"/>
+<text x="236.5" y="508" class="s" text-anchor="middle">ago</text>
+<path class="in" style="animation-delay:480ms" fill="#a78bfa" opacity="0.75" d="M257,494 V442.7142857142857 Q257,439.7142857142857 260,439.7142857142857 H279 Q282,439.7142857142857 282,442.7142857142857 V494 Z"/>
+<text x="269.5" y="508" class="s" text-anchor="middle">set</text>
+<path class="in" style="animation-delay:520ms" fill="#a78bfa" opacity="0.75" d="M290,494 V378.42857142857144 Q290,375.42857142857144 293,375.42857142857144 H312 Q315,375.42857142857144 315,378.42857142857144 V494 Z"/>
+<text x="302.5" y="508" class="s" text-anchor="middle">out</text>
+<path class="in" style="animation-delay:560ms" fill="#a78bfa" opacity="0.75" d="M323,494 V414.85714285714283 Q323,411.85714285714283 326,411.85714285714283 H345 Q348,411.85714285714283 348,414.85714285714283 V494 Z"/>
+<text x="335.5" y="508" class="s" text-anchor="middle">nov</text>
+<path class="in" style="animation-delay:600ms" fill="#ddd6fe" opacity="1" d="M356,494 V357 Q356,354 359,354 H378 Q381,354 381,357 V494 Z"/>
+<text x="368.5" y="508" class="s" text-anchor="middle">dez</text>
+<text x="368.5" y="349" class="s" text-anchor="middle" style="fill:#e6edf3">196</text>
+<text x="401.5" y="508" class="s" text-anchor="middle">jan</text>
+<text x="22" y="532" class="l">recorde: <tspan fill="#e6edf3" font-weight="700">99 em 31/12/2026</tspan></text>
 <text x="440" y="330" class="h">Onde</text><text x="484" y="330" class="s">commits por repositório</text>
 <g class="in" style="animation-delay:300ms">
 <text x="440" y="356" class="l" style="fill:#e6edf3">🔒 ultralims · privados</text>
 <rect x="440" y="361" width="316" height="6" rx="3" fill="#a78bfa"/>
-<text x="762" y="368" class="s">1.046</text></g>
+<text x="762" y="368" class="s">1.139</text></g>
 <g class="in" style="animation-delay:360ms">
 <text x="440" y="381" class="l" style="fill:#e6edf3">Brunoo47</text>
-<rect x="440" y="386" width="4.833652007648183" height="6" rx="3" fill="#56d4dd"/>
-<text x="450.8336520076482" y="393" class="s">16</text></g>
+<rect x="440" y="386" width="4.438981562774363" height="6" rx="3" fill="#56d4dd"/>
+<text x="450.43898156277436" y="393" class="s">16</text></g>
 <g class="in" style="animation-delay:420ms">
 <text x="440" y="406" class="l" style="fill:#e6edf3">app-aws</text>
 <rect x="440" y="411" width="3" height="6" rx="3" fill="#56d4dd"/>
@@ -462,5 +460,5 @@
 <text x="449" y="443" class="s">3</text></g>
 <line x1="22" y1="552" x2="802" y2="552" stroke="#30363d"/>
 <text x="22" y="574" class="s">🔒 privados entram só como números — nenhum nome, mensagem ou código sai dos repositórios.</text>
-<text x="802" y="22" class="s" text-anchor="end">atualizado 31/12/2026, 13:55</text>
+<text x="802" y="22" class="s" text-anchor="end">atualizado 01/01/2027, 14:01</text>
 </svg>
